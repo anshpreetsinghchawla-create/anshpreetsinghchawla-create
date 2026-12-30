@@ -51,7 +51,7 @@ I am in New Delhi, learning Spanish and German, and usually have music on.
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-num-dark.svg"><img src="assets/h-num-light.svg" alt="Under the hood" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg"><img src="assets/numbers-light.svg" alt="1.63 Sharpe ratio, India equities, backtest after costs. 1.89 average Sharpe ratio, WorldQuant Gold level. 0.99% tail risk breached against a 1% target. 1.43 million hypotheses tested in one study." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/scale-dark.svg"><img src="assets/scale-light.svg" alt="1.43 million hypotheses in one study, 1.59 million exchange filings, 9.2 million price bars, 5,638 days of tail risk" width="100%"></picture>
 </p>
 
 <p>
