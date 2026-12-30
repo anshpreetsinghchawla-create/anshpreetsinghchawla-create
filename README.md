@@ -1,8 +1,8 @@
 <img src="assets/name.svg" alt="Anshpreet Singh Chawla, quantitative researcher" width="100%">
 
-Hi, I am Anshpreet. I do quantitative research. In many of my projects I take a method from another field, such as hydrology or epidemiology, and test it on market data. A lot of them do not work, and I try to learn from those too.
+I research systematic trading strategies, market microstructure and risk. Much of the work adapts methods from other fields, including hydrology, epidemiology and topology, and tests them on financial markets.
 
-At the moment I am working on [market making](https://github.com/anshpreetsinghchawla-create/thales-capital/tree/main/Avellaneda-Stoikov%20Market%20Making%20Model) and on how liquidity affects option prices. I still have a lot to learn, so corrections and suggestions are welcome.
+Current work covers [market making](https://github.com/anshpreetsinghchawla-create/thales-capital/tree/main/Avellaneda-Stoikov%20Market%20Making%20Model) and the effect of liquidity on option prices. Selected projects are below.
 
 <br>
 
@@ -20,9 +20,9 @@ At the moment I am working on [market making](https://github.com/anshpreetsinghc
 
 <br>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tested-dark.svg"><img src="assets/tested-light.svg" alt="63 trading ideas tested, 16 have held up so far. India events: 14 rejected, 8 held up, Gold futures: 7 rejected, 4 held up, India stocks: 8 rejected, 0 held up, US equities: 7 rejected, 0 held up, Funds bonds: 4 rejected, 2 held up, Crypto: 6 rejected, 0 held up, Options: 1 rejected, 2 held up" width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/record-dark.svg"><img src="assets/record-light.svg" alt="63 trading ideas tested, 16 have held up so far. India events: 14 rejected, 8 held up, Gold futures: 7 rejected, 4 held up, India stocks: 8 rejected, 0 held up, US equities: 7 rejected, 0 held up, Funds bonds: 4 rejected, 2 held up, Crypto: 6 rejected, 0 held up, Options: 1 rejected, 2 held up" width="100%"></picture></p>
 
-Before I trust a result, I look for reasons it could be wrong, such as trading costs, bad data or luck.
+Each idea is tested against trading costs, data errors and chance before it is taken further.
 
 <br>
 
@@ -46,6 +46,6 @@ A tool that turns textbooks into lectures, built during the Sarvam startup progr
 
 <br>
 
-Outside work I like football, Aoashi, Pokémon and music.
+Outside work: football, Aoashi, Pokémon and music.
 
 [LinkedIn](https://www.linkedin.com/in/anshpreet-singh-chawla/) · [Email](mailto:anshpreetsinghchawla@gmail.com)
