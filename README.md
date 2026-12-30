@@ -1,48 +1,24 @@
-<img src="assets/eclipse.svg" alt="Anshpreet Singh Chawla. Quantitative research." width="100%">
+<img src="assets/paths.svg" alt="Anshpreet Singh Chawla, quantitative researcher" width="100%">
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
-  <img src="assets/numbers-light.svg" alt="115 articles, 7 papers, 1.59 million exchange filings, 9.2 million price bars" width="100%">
-</picture>
-
-<br>
-
-### Papers
-
-| | | |
-|:--|:--|--:|
-| [Thin Books and Dirty Prices](https://thalescapital.in/research/papers/thin-books-and-dirty-prices) | Thales Capital | 2026 |
-| [New Listing Grid Study](https://thalescapital.in/research/papers/new-listing-grid-study) | Thales Capital | 2026 |
-| [Forecasting in Energy Commodity Markets](https://www.linkedin.com/posts/miura-financial-research_forecasting-in-energy-markets-ugcPost-7536506678725435393-hMKK), co-author | Miura | 2026 |
-| [Risk Parity Portfolio via Wasserstein Gradient Flows](https://drive.google.com/file/d/1PyEB8pM9DiY8V7ihjAMhNZ9jHQyKN4c5/view) | Finvestment Review | 2026 |
-| [An Enhanced Portfolio Optimization Framework for Volatile and Emerging Markets](https://dstreetsr.com/wp-content/uploads/2026/05/DRAVYA-2025.pdf) | Dravya | 2026 |
-| [Coin Tosses and Alpha](https://lnkd.in/d9ZpprQu) | Vitta | 2025 |
-| A No-Arbitrage Model for Programmable Financial Assets | WealthWise | |
-
-### Private
-
-| | |
-|:--|:--|
-| **Night Desk** | Simulated books across several markets, running continuously |
-| **Market Maker** | Two-sided quoting, from replay to exchange test network |
-| **Risk Room** | Adaptive Value at Risk, 5,638 trading days, 0.99% breached against a 1% target |
-| **Senoir** | Real-time DJ that works from any playlist |
-
-### Public
-
-**[HearMeOut](https://hearmeoutbyforkoff.netlify.app/)** turns ordinary headphones into a basic hearing aid. Free, by Fork Off, an open-source non-profit. [Code](https://github.com/forkoffproblems/HearMeOut)
-
-**Notebooks:** [Market making](https://github.com/anshpreetsinghchawla-create/thales-capital/tree/main/Avellaneda-Stoikov%20Market%20Making%20Model) &nbsp;/&nbsp; [Optimal execution](https://github.com/anshpreetsinghchawla-create/thales-lab/tree/main/Almgren-Chriss%20Optimal%20Execution%20Model) &nbsp;/&nbsp; [Latent order book](https://github.com/anshpreetsinghchawla-create/thales-lab/tree/main/LLOB%20Model) &nbsp;/&nbsp; [Transfer entropy](https://github.com/anshpreetsinghchawla-create/thales-capital/tree/main/Transfer%20Entropy%20Model) &nbsp;/&nbsp; [Kelly criterion](https://github.com/anshpreetsinghchawla-create/thales-capital/tree/main/Improving%20Kelly%20Criterion)
-
-### Record
-
-| | |
-|:--|:--|
-| **WorldQuant** | Gold level |
-| **International Quant Championship 2026** | Top 20% |
-
-<br>
-
-[Thales Capital](https://thalescapital.in) &nbsp;/&nbsp; [Articles](https://thalescapital.in/research) &nbsp;/&nbsp; [Careers](https://thalescapital.in/careers) &nbsp;/&nbsp; [Contact](https://www.linkedin.com/in/anshpreet-singh-chawla/)
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-research-dark.svg"><img src="assets/h-research-light.svg" alt="Research" width="100%"></picture>
+<a href="https://github.com/anshpreetsinghchawla-create/thales-capital/tree/main/Avellaneda-Stoikov%20Market%20Making%20Model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/e1-dark.svg"><img src="assets/e1-light.svg" alt="Market making. Reservation price under inventory risk" width="100%"></picture></a>
+<a href="https://github.com/anshpreetsinghchawla-create/thales-lab/tree/main/Almgren-Chriss%20Optimal%20Execution%20Model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/e2-dark.svg"><img src="assets/e2-light.svg" alt="Optimal execution. Almgren-Chriss trajectory" width="100%"></picture></a>
+<a href="https://github.com/anshpreetsinghchawla-create/thales-lab/tree/main/LLOB%20Model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/e3-dark.svg"><img src="assets/e3-light.svg" alt="Market impact. Square root law" width="100%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/e4-dark.svg"><img src="assets/e4-light.svg" alt="Tail risk. Adaptive conformal inference update" width="100%"></picture>
+<a href="https://github.com/anshpreetsinghchawla-create/thales-capital/tree/main/Transfer%20Entropy%20Model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/e5-dark.svg"><img src="assets/e5-light.svg" alt="Information flow. Transfer entropy" width="100%"></picture></a>
+<a href="https://github.com/anshpreetsinghchawla-create/thales-capital/tree/main/Improving%20Kelly%20Criterion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/e6-dark.svg"><img src="assets/e6-light.svg" alt="Position sizing. Kelly fraction" width="100%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-papers-dark.svg"><img src="assets/h-papers-light.svg" alt="Papers" width="100%"></picture>
+<a href="https://thalescapital.in/research/papers/thin-books-and-dirty-prices"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p1-dark.svg"><img src="assets/p1-light.svg" alt="Thin Books and Dirty Prices. working paper, 2026" width="100%"></picture></a>
+<a href="https://thalescapital.in/research/papers/new-listing-grid-study"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p2-dark.svg"><img src="assets/p2-light.svg" alt="New Listing Grid Study. working paper, 2026" width="100%"></picture></a>
+<a href="https://www.linkedin.com/posts/miura-financial-research_forecasting-in-energy-markets-ugcPost-7536506678725435393-hMKK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p3-dark.svg"><img src="assets/p3-light.svg" alt="Forecasting in Energy Commodity Markets. Miura, co-author, 2026" width="100%"></picture></a>
+<a href="https://drive.google.com/file/d/1PyEB8pM9DiY8V7ihjAMhNZ9jHQyKN4c5/view"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p4-dark.svg"><img src="assets/p4-light.svg" alt="Risk Parity via Wasserstein Gradient Flows. Finvestment Review, 2026" width="100%"></picture></a>
+<a href="https://dstreetsr.com/wp-content/uploads/2026/05/DRAVYA-2025.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p5-dark.svg"><img src="assets/p5-light.svg" alt="Portfolio Optimization for Volatile and Emerging Markets. Dravya, 2026" width="100%"></picture></a>
+<a href="https://lnkd.in/d9ZpprQu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p6-dark.svg"><img src="assets/p6-light.svg" alt="Coin Tosses and Alpha. Vitta, 2025" width="100%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/p7-dark.svg"><img src="assets/p7-light.svg" alt="A No-Arbitrage Model for Programmable Financial Assets. WealthWise" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-scale-dark.svg"><img src="assets/h-scale-light.svg" alt="Scale" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg"><img src="assets/numbers-light.svg" alt="1.43 million hypotheses in one study, 1.59 million exchange filings, 9.2 million price bars, 5,638 days of tail risk" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-record-dark.svg"><img src="assets/h-record-light.svg" alt="Record" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/r1-dark.svg"><img src="assets/r1-light.svg" alt="WorldQuant. Gold level" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/r2-dark.svg"><img src="assets/r2-light.svg" alt="International Quant Championship 2026. top 20%" width="100%"></picture>
+</p>
