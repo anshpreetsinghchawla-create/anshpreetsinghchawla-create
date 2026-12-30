@@ -1,20 +1,28 @@
 <img src="assets/pitch.svg" alt="Anshpreet Singh Chawla, quantitative researcher. A football pitch seen from above, divided into the space each of 22 players controls. One player, the left back, is red." width="100%">
 
-Aoashi is about a kid who learns to see the whole pitch from above. That is what I try to do with markets: stop staring at the ball and find where the space is.
+I borrow ideas from places finance does not look, like rivers, epidemics, geometry and prime numbers, and test whether markets obey them. Usually they do not. I like finding out why.
 
-I work on event-driven equities in India, [market making](https://github.com/anshpreetsinghchawla-create/thales-capital/tree/main/Avellaneda-Stoikov%20Market%20Making%20Model), tail risk, and an AI DJ called Senoir that has played a real party.
+My days go into event-driven equities in India, [market making](https://github.com/anshpreetsinghchawla-create/thales-capital/tree/main/Avellaneda-Stoikov%20Market%20Making%20Model) and tail risk. My nights go into whatever I cannot stop thinking about.
+
+<br>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-fx-dark.svg"><img src="assets/t-fx-light.svg" alt="Currencies as a network. A tree linking 16 currencies, with the euro as a hub." width="270"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-river-dark.svg"><img src="assets/t-river-light.svg" alt="Volatility as a river. Nasdaq volatility in 2020 split into a sudden flood and a slow underlying flow." width="270"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-sir-dark.svg"><img src="assets/t-sir-light.svg" alt="Bad orders as an epidemic. Epidemic curves applied to order flow." width="270"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-shape-dark.svg"><img src="assets/t-shape-light.svg" alt="The shape of a crash. Ten US sectors plotted by correlation distance: spread out in 2017, collapsed together in March 2020." width="270"></picture>
+<a href="https://github.com/anshpreetsinghchawla-create/thales-capital/tree/main/Latent%20Limit%20Order%20Book%20(LLOB)%20model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-book-dark.svg"><img src="assets/t-book-light.svg" alt="The hidden order book. Latent order book depth, thinning to nothing at the price." width="270"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-tail-dark.svg"><img src="assets/t-tail-light.svg" alt="Tail risk that learns. Daily Nasdaq returns against an adaptive 99 percent risk limit." width="270"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-prime-dark.svg"><img src="assets/t-prime-light.svg" alt="Teaching AI prime numbers. Prime numbers arranged in a spiral." width="270"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-dj-dark.svg"><img src="assets/t-dj-light.svg" alt="Senoir, an AI DJ. Two sound waves crossing over." width="270"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-poke-dark.svg"><img src="assets/t-poke-light.svg" alt="A Pokémon portfolio, too. Efficient frontier of the 18 Pokémon types." width="270"></picture>
+</p>
 
 <br>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ideas-dark.svg"><img src="assets/ideas-light.svg" alt="63 trading ideas tested, 16 still alive. India events: 14 rejected, 8 alive, Gold futures: 7 rejected, 4 alive, India stocks: 8 rejected, 0 alive, US equities: 7 rejected, 0 alive, Funds bonds: 4 rejected, 2 alive, Crypto: 6 rejected, 0 alive, Options: 1 rejected, 2 alive" width="100%"></picture></p>
 
-I ask one question first: why has nobody found this already? Then I try to break the idea before it can cost money. Most of them break.
-
-<br>
-
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pokemon-dark.svg"><img src="assets/pokemon-light.svg" alt="Can you build a portfolio out of Pokémon? Eighteen types plotted by average damage edge and risk, with the efficient frontier. The best team mixes 11 types and carries about a tenth of the risk of a single type." width="100%"></picture></p>
-
-Ground hits hardest but gets shut out by anything that flies. Mix the types and almost all of that risk disappears. Same maths as a real book.
+First question, every time: why has nobody found this already? Then I try to break it before it can cost money.
 
 <br>
 
@@ -28,6 +36,8 @@ Ground hits hardest but gets shut out by anything that flies. Mix the types and 
 [Coin Tosses and Alpha](https://lnkd.in/d9ZpprQu)<br>
 A No-Arbitrage Model for Programmable Financial Assets
 
-[LinkedIn](https://www.linkedin.com/in/anshpreet-singh-chawla/) · [Email](mailto:anshpreetsinghchawla@gmail.com) · [HearMeOut](https://hearmeoutbyforkoff.netlify.app/), a free hearing aid from ordinary headphones
+<br>
 
-<sub>Type data from PokéAPI. Pokémon belongs to Nintendo, Creatures and Game Freak.</sub>
+The pitch at the top is for football and Aoashi: the best player is the one who sees the space first. I also started [HearMeOut](https://hearmeoutbyforkoff.netlify.app/), which turns ordinary headphones into a free hearing aid.
+
+[LinkedIn](https://www.linkedin.com/in/anshpreet-singh-chawla/) · [Email](mailto:anshpreetsinghchawla@gmail.com)
