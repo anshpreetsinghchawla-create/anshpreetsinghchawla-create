@@ -1,5 +1,5 @@
 <img src="primes.svg" alt="Coming soon" width="100%">
 
-We are trying to teach machines mathematical intuition. Like how you can almost tell if a number is prime just by looking at it.
+A project on whether a neural network can learn to recognise prime numbers. I will share it here when it is ready.
 
 [Back to my profile](https://github.com/anshpreetsinghchawla-create)

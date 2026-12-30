@@ -1,5 +1,5 @@
 <img src="senoir.svg" alt="Coming soon" width="100%">
 
-Give it a playlist and it builds the set and mixes it live. It has already played a real party.
+An app that takes a playlist, plans a set and mixes it live. I will share it here when it is ready.
 
 [Back to my profile](https://github.com/anshpreetsinghchawla-create)
