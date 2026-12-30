@@ -1,4 +1,4 @@
-<img src="assets/name.svg" alt="Anshpreet Singh Chawla, quantitative researcher" width="100%">
+<img src="assets/title.svg" alt="Anshpreet Singh Chawla, Quantitative Researcher" width="100%">
 
 I research systematic trading strategies, market microstructure and risk. Much of the work adapts methods from other fields, including hydrology, epidemiology and topology, and tests them on financial markets.
 
